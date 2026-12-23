@@ -1,0 +1,39 @@
+/* Текст, ссылки и заголовки. */
+body { font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 1.65; color: #394b58; }
+a { color: #176e98; text-decoration: none; }
+a:hover { color: #104a67; text-decoration: underline; }
+a:focus-visible { outline: 3px solid #e7a72d; outline-offset: 4px; }
+h1, h2, h3, p { margin-top: 0; }
+h1, h2, h3 { line-height: 1.25; }
+h1 { margin-bottom: 11px; color: #264e67; font-size: 27px; font-weight: 400; }
+h2 { margin-bottom: 15px; color: #2d5771; font-size: 22px; font-weight: 400; }
+h3 { color: #2d5771; font-size: 17px; font-weight: 400; }
+p { margin-bottom: 14px; }
+.site-title { display: inline-block; margin-bottom: 0; color: #d7f1ff; font-size: 39px; font-weight: 400; line-height: 1.2; letter-spacing: 1px; }
+.site-title:hover { color: #fff; text-decoration: none; }
+.site-subtitle { margin: 6px 0 0; color: #fff; font-size: 14px; }
+.site-nav a { color: #fff; line-height: 1.3; font-size: 13px; }
+.site-nav a:hover { text-decoration: none; }
+.lead { color: #5c7180; font-size: 15px; }
+.image-caption { margin: 8px 0 0; color: #667d8c; font-size: 12px; }
+.actor-card p { color: #657b89; font-size: 12px; }
+.read-more { font-size: 12px; font-weight: 700; }
+.sidebar-heading { color: #fff; font-size: 13px; font-weight: 400; line-height: 1.4; }
+.sidebar-intro strong { display: block; color: #2d5771; font-size: 16px; font-weight: 400; }
+.sidebar-intro span { color: #6a8190; font-size: 11px; }
+.sidebar-body { font-size: 13px; }
+.sidebar-body p:last-child { margin-bottom: 0; }
+.cinema-banner h2 { color: #fff; font-size: 26px; margin-bottom: 5px; text-shadow: 0 2px 4px #330409; }
+.cinema-banner p { color: #fff; font-size: 12px; text-shadow: 0 2px 4px #330409; }
+.cinema-banner a { color: #7b1924; font-size: 12px; }
+.breadcrumbs { color: #657e8c; font-size: 12px; margin: 0 0 19px; }
+.breadcrumbs span { margin: 0 5px; }
+.profile-section h2 { font-size: 20px; margin-bottom: 11px; }
+.site-footer { color: #69818f; font-size: 11px; }
+.site-footer strong { font-weight: 400; color: #3e5d70; }
+@media (max-width: 480px) {
+  h1 { font-size: 25px; }
+  .site-title { font-size: 35px; }
+  .actor-card h3 { font-size: 20px; }
+  .actor-card p { font-size: 14px; }
+}

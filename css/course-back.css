@@ -1,0 +1,27 @@
+.course-back {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  padding: 11px 16px;
+  border: 1px solid #ffffff80;
+  border-radius: 5px;
+  background: #2d5771;
+  color: #fff;
+  font: 600 14px/20px Arial, sans-serif;
+  text-decoration: none;
+}
+.course-back::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-left: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+.course-back:hover, .course-back:focus-visible {
+  background: #1d3e53;
+  color: #fff;
+  text-decoration: none;
+}
+.course-back:focus-visible { outline: 3px solid #e7a72d; outline-offset: 3px; }

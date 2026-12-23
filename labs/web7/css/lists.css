@@ -1,0 +1,18 @@
+/* Навигационные и содержательные списки. */
+.nav-list { display: flex; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; }
+.sidebar-list { margin: 0; padding: 0; list-style: none; }
+.sidebar-list li { border-bottom: 1px solid #e5eef3; }
+.sidebar-list li:last-child { border-bottom: 0; }
+.sidebar-list a { display: block; padding: 7px 0; }
+.sidebar-list a[aria-current] { color: #264e67; font-weight: 700; }
+.sidebar-list a::before { content: "›"; margin-right: 8px; color: #8eb3c8; }
+.film-list { margin: 0; padding-left: 21px; }
+.film-list li { padding: 3px 0 3px 3px; }
+.film-list li::marker { color: #5993b2; }
+.facts { margin: 0 0 22px; }
+.facts div { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 14px; padding: 9px 0; border-bottom: 1px solid #e1ebf0; }
+.facts dt { color: #647d8c; }
+.facts dd { margin: 0; color: #304f63; }
+@media (max-width: 480px) {
+  .facts div { grid-template-columns: 95px minmax(0, 1fr); gap: 10px; }
+}

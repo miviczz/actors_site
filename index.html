@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Учебный сайт об актёрах: Уилл Смит, Джим Керри и Брэд Питт. Краткие биографии, фотографии и подборки фильмов.">
+    <meta name="keywords" content="актёры кино, биографии актёров, Уилл Смит, Джим Керри, Брэд Питт, фильмы">
+    <meta name="author" content="Кращук Н. К.">
+    <title>Актёры — биографии, роли и мир кино</title>
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/typography.css">
+    <link rel="stylesheet" href="css/images.css">
+    <link rel="stylesheet" href="css/lists.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+    <div class="site" id="top">
+        <header class="site-header">
+            <div class="header-copy">
+                <a class="site-title" href="index.html">Актёры</a>
+                <p class="site-subtitle">Биографии, роли и мир кино</p>
+            </div>
+        </header>
+
+        <nav class="site-nav" aria-label="Основное меню">
+            <ul class="nav-list">
+                <li><a href="index.html" aria-current="page">Главная</a></li>
+                <li><a href="index.html#actors">Актёры</a></li>
+                <li><a href="pages/labs.html">Лабораторные</a></li>
+                <li><a href="index.html#about">О сайте</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+
+        <div class="page-columns">
+            <main class="main-content" id="main">
+                <section class="section" aria-labelledby="welcome-title">
+                    <h1 id="welcome-title">Актёры и их истории</h1>
+                    <p class="lead">Любимые фильмы начинаются с героев, которых мы запоминаем. Познакомьтесь с актёрами, создающими эти образы.</p>
+                    <figure class="hero-frame">
+                        <a class="photo-link" href="images/acters.jpg" target="_blank" rel="noopener" title="Открыть фотографию в полном размере">
+                            <img class="hero-photo" src="images/acters.jpg" width="1536" height="1024" alt="Общая фотография актёров">
+                        </a>
+                        <figcaption class="image-caption">Три актёра — три разных взгляда на кино.</figcaption>
+                    </figure>
+                </section>
+
+                <section class="section" id="actors" aria-labelledby="actors-title">
+                    <h2 id="actors-title">Выберите актёра</h2>
+                    <div class="actor-grid">
+                        <article class="actor-card">
+                            <a class="photo-link" href="pages/indexSmith.html">
+                                <img class="actor-photo smith" src="images/will_smith.jpg" alt="Уилл Смит" loading="lazy">
+                            </a>
+                            <h3><a href="pages/indexSmith.html">Уилл Смит</a></h3>
+                            <p>Харизма, юмор и драматические роли.</p>
+                            <a class="read-more" href="pages/indexSmith.html">Биография →</a>
+                        </article>
+                        <article class="actor-card">
+                            <a class="photo-link" href="pages/indexJim.html">
+                                <img class="actor-photo jim" src="images/jim_carrey.jpg" alt="Джим Керри" loading="lazy">
+                            </a>
+                            <h3><a href="pages/indexJim.html">Джим Керри</a></h3>
+                            <p>Выразительная мимика и яркие образы.</p>
+                            <a class="read-more" href="pages/indexJim.html">Биография →</a>
+                        </article>
+                        <article class="actor-card">
+                            <a class="photo-link" href="pages/indexPit.html">
+                                <img class="actor-photo pitt" src="images/brad_pitt.jpg" alt="Брэд Питт" loading="lazy">
+                            </a>
+                            <h3><a href="pages/indexPit.html">Брэд Питт</a></h3>
+                            <p>Разные характеры и запоминающиеся роли.</p>
+                            <a class="read-more" href="pages/indexPit.html">Биография →</a>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="section" id="about" aria-labelledby="about-title">
+                    <h2 id="about-title">О сайте</h2>
+                    <div class="intro-note">
+                        <p>Этот сайт посвящён актёрам и их работам. Здесь собраны краткие биографии, фотографии и подборки фильмов. Начните с любимого актёра или откройте для себя новое имя.</p>
+                    </div>
+                </section>
+            </main>
+
+            <aside class="sidebar" aria-label="Дополнительная навигация">
+                <div class="sidebar-intro">
+                    <img class="rss-icon" src="images/rss2.png" width="70" height="70" alt="">
+                    <p><strong>Материалы сайта</strong><span>Биографии и избранные роли</span></p>
+                </div>
+
+                <section class="sidebar-section">
+                    <h2 class="sidebar-heading">Актёры</h2>
+                    <div class="sidebar-body">
+                        <ul class="sidebar-list">
+                            <li><a href="pages/indexSmith.html">Уилл Смит</a></li>
+                            <li><a href="pages/indexJim.html">Джим Керри</a></li>
+                            <li><a href="pages/indexPit.html">Брэд Питт</a></li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="sidebar-section">
+                    <h2 class="sidebar-heading">Разделы сайта</h2>
+                    <div class="sidebar-body">
+                        <ul class="sidebar-list">
+                            <li><a href="index.html">Главная страница</a></li>
+                            <li><a href="index.html#actors">Все актёры</a></li>
+                            <li><a href="pages/labs.html">Лабораторные работы</a></li>
+                            <li><a href="index.html#about">О проекте</a></li>
+                            <li><a href="#contacts">Связаться с автором</a></li>
+                        </ul>
+                    </div>
+                </section>
+            </aside>
+        </div>
+
+        <footer class="site-footer" id="contacts">
+            <div class="footer-line">
+                <p><strong>Актёры · Учебный сайт</strong><br>Разработчик: Кращук Н. К.</p>
+                <p><a href="mailto:krashuk3@mail.ru">krashuk3@mail.ru</a><br><a href="#top">Наверх ↑</a></p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

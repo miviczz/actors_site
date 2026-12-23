@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Лабораторные работы по веб-разработке. Страницы сайта «Актёры», макет, таблица, адаптивная вёрстка и расчёт на JavaScript.">
+    <meta name="keywords" content="лабораторные работы, веб-разработка, HTML, CSS, JavaScript, Актёры">
+    <meta name="author" content="Кращук Н. К.">
+    <title>Лабораторные работы | Актёры</title>
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/typography.css">
+    <link rel="stylesheet" href="../css/images.css">
+    <link rel="stylesheet" href="../css/lists.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+    <div class="site" id="top">
+        <header class="site-header">
+            <div class="header-copy">
+                <a class="site-title" href="../index.html">Актёры</a>
+                <p class="site-subtitle">Биографии, роли и мир кино</p>
+            </div>
+        </header>
+
+        <nav class="site-nav" aria-label="Основное меню">
+            <ul class="nav-list">
+                <li><a href="../index.html">Главная</a></li>
+                <li><a href="../index.html#actors">Актёры</a></li>
+                <li><a href="labs.html" aria-current="page">Лабораторные</a></li>
+                <li><a href="../index.html#about">О сайте</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+
+        <div class="page-columns">
+            <main class="main-content" id="main">
+                <nav class="breadcrumbs" aria-label="Путь к странице">
+                    <a href="../index.html">Главная</a><span>/</span>Лабораторные работы
+                </nav>
+                <h1>Лабораторные работы</h1>
+                <ul class="lab-list">
+                    <li>
+                        <h2>№ 2. Сайт об актёрах на HTML</h2>
+                        <a class="read-more lab-open" href="../labs/web2/index.html" target="_blank" rel="noopener" aria-label="Открыть сайт из лабораторной № 2">Открыть сайт</a>
+                    </li>
+                    <li>
+                        <h2>№ 5. Макет сайта «Актёры»</h2>
+                        <a class="read-more lab-open" href="../labs/web5/index.html" target="_blank" rel="noopener" aria-label="Открыть макет из лабораторной № 5">Открыть макет</a>
+                    </li>
+                    <li>
+                        <h2>№ 6. Оформление таблицы с помощью CSS</h2>
+                        <a class="read-more lab-open" href="../labs/web6/index.html" target="_blank" rel="noopener" aria-label="Открыть сайт из лабораторной № 6">Открыть сайт</a>
+                    </li>
+                    <li>
+                        <h2>№ 7. Адаптивная вёрстка сайта «Актёры»</h2>
+                        <a class="read-more lab-open" href="../labs/web7/index.html" target="_blank" rel="noopener" aria-label="Открыть сайт из лабораторной № 7">Открыть сайт</a>
+                    </li>
+                    <li>
+                        <h2>№ 9. Вычисление arctg(x) на JavaScript</h2>
+                        <a class="read-more lab-open" href="../labs/web9/index.html" target="_blank" rel="noopener" aria-label="Открыть сайт из лабораторной № 9">Открыть сайт</a>
+                    </li>
+                </ul>
+            </main>
+
+            <aside class="sidebar" aria-label="Дополнительная навигация">
+                <div class="sidebar-intro">
+                    <img class="rss-icon" src="../images/rss2.png" width="70" height="70" alt="">
+                    <p><strong>Материалы сайта</strong><span>Биографии и избранные роли</span></p>
+                </div>
+
+                <section class="sidebar-section">
+                    <h2 class="sidebar-heading">Актёры</h2>
+                    <div class="sidebar-body">
+                        <ul class="sidebar-list">
+                            <li><a href="indexSmith.html">Уилл Смит</a></li>
+                            <li><a href="indexJim.html">Джим Керри</a></li>
+                            <li><a href="indexPit.html">Брэд Питт</a></li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="sidebar-section">
+                    <h2 class="sidebar-heading">Разделы сайта</h2>
+                    <div class="sidebar-body">
+                        <ul class="sidebar-list">
+                            <li><a href="../index.html">Главная страница</a></li>
+                            <li><a href="../index.html#actors">Все актёры</a></li>
+                            <li><a href="labs.html" aria-current="page">Лабораторные работы</a></li>
+                            <li><a href="../index.html#about">О проекте</a></li>
+                            <li><a href="#contacts">Связаться с автором</a></li>
+                        </ul>
+                    </div>
+                </section>
+            </aside>
+        </div>
+
+        <footer class="site-footer" id="contacts">
+            <div class="footer-line">
+                <p><strong>Актёры · Учебный сайт</strong><br>Разработчик: Кращук Н. К.</p>
+                <p><a href="mailto:krashuk3@mail.ru">krashuk3@mail.ru</a><br><a href="#top">Наверх ↑</a></p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
